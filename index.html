@@ -42,7 +42,7 @@
      <section id="metas">
       <h2> Minhas metas</h2>
       <ol>
-        <li>Bominar HTML, CSS e JavaScript</li>
+        <li>Dominar HTML, CSS e JavaScript</li>
         <li> Aprender React e Next.js 16</li>
         <li>Criar e publicar sistemas completos</li>
       </ol>
@@ -61,7 +61,52 @@
       </article>
 
      </section>
-    <!-- Degraus 8 e 9: formulários -->
+    <!-- Degraus 8: formulários -->
+     <section id="cadastro">
+      <h2>Cadastro</h2>
+      <p>Receba novidades sobre meus projetos.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Seus dados</legend>
+
+          <p>
+            <label for="cad-nome">Nome completo</label>
+            <input type="text" id="cad-nome" name="nome" required autocomplete="name">
+          </p>
+
+          <p>
+            <label for="cad-email">E-mail</label>
+            <input type="email" id="cad-email" name="email" placeholder="voce@exemplo.com" required autocomplete="email">
+          </p>
+
+          <p>
+            <label for="cad-senha">Senha (mínimo de 8 caracteres)</label>
+            <input type="password" id="cad-senha" name="senha" minlength="8" required autocomplete="new-password">
+          </p>
+
+          <p>
+            <label for="cad-nascimento">Data de nascimento</label>
+            <input type="date" id="cad-nascimento" name="nascimento" required>
+          </p>
+
+          <p>
+            <label for="cad-telefone">Telefone (opcional)</label>
+            <input type="tel" id="cad-telefone" name="telefone" autocomplete="tel">
+          </p>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="cad-termos" name="termos" required>
+          <label for="cad-termos">Li e aceito os termos de uso</label>
+        </p>
+
+        <button type="submit">Criar cadastro</button>
+      </form>
+
+     </section>
+
+    <!-- Degraus 9: formulários de duvidas-->
+
   </main>
 
   <footer>
