@@ -59,9 +59,10 @@
         <p>Minha primeira página, feita com HTML semântico e acessível.</p>
         <a href="https://github.com/FAquinoDev/portfolio" target="_blank" rel="noopener noreferrer">Ver o código no GitHub</a>
       </article>
-
      </section>
+
     <!-- Degraus 8: formulários -->
+
      <section id="cadastro">
       <h2>Cadastro</h2>
       <p>Receba novidades sobre meus projetos.</p>
@@ -102,10 +103,61 @@
 
         <button type="submit">Criar cadastro</button>
       </form>
-
      </section>
 
     <!-- Degraus 9: formulários de duvidas-->
+
+     <section id="contato">
+      <h2>Dúvidas e mensagens</h2>
+      <p>Envie sua pergunta ou proposta. Respondo assim que possível.</p>
+
+      <form action="#" method="post">
+
+        <p>
+          <label for="msg-nome">Nome</label>
+          <input type="text" id="msg-nome" name="nome" required autocomplete="name">
+        </p>
+
+        <p>
+          <label for="msg-email">E-mail</label>
+          <input type="email" id="msg-email" name="email" required autocomplete="email">
+        </p>
+
+        <p>
+          <label for="msg-assunto">Assunto</label>
+          <select id="msg-assunto" name="assunto" required>
+            <option value="">Escolha uma opção</option>
+            <option value="duvida">Dúvida</option>
+            <option value="projeto">Proposta de projeto</option>
+            <option value="outro">Outro</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Como prefere receber a resposta?</legend>
+          <p>
+            <input type="radio" id="resp-email" name="resposta" value="email" checked>
+            <label for="resp-email">E-mail</label>
+          </p>
+          <p>
+            <input type="radio" id="resp-tel" name="resposta" value="telefone">
+            <label for="resp-tel">Telefone</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="msg-texto">Mensagem</label>
+          <textarea id="msg-texto" name="mensagem" rows="5" minlength="10" required></textarea>
+        </p>
+
+        <p>
+          <input type="checkbox" id="msg-aceite" name="aceite" required>
+          <label for="msg-aceite">Concordo em ser contatado sobre esta mensagem</label>
+        </p>
+
+        <button type="submit">Enviar mensagem</button>
+      </form>
+    </section>
 
   </main>
 
